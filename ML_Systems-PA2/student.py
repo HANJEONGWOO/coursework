@@ -1,11 +1,11 @@
-'PA2: causal routing with model-specific queue and interference policies.\n\n8B uses many narrow replicas and protects ongoing token generation.\n70B retains the reference policy after independent validation.\n400B isolates long-context work from the short-request service queue.\nAll decisions use only documented observations and published constants.\n'
+"""PA2 model-specific request routing and tensor-parallel layouts."""
 
 
 from functools import lru_cache
 from tp_api import Replica
 
 
-_small_WIDTHS = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+_small_WIDTHS = [1] * 28 + [2, 2]
 _small_QUEUE_WEIGHT = 1.0
 _small_DECODE_WEIGHT = 0.25
 _small_INTERFERENCE_WEIGHT = 4.0
@@ -59,8 +59,18 @@ def _small_goal(q):
 def _small_route(request, state):
     if not state.candidates:
         raise ValueError("The runner must provide a feasible candidate")
+    candidates = state.candidates
+    if request.prompt_tokens >= 16384:
+        idle_wide = [r for r in candidates if r.tp == 2 and not r.residents]
+        if idle_wide:
+            return idle_wide[0].id
+    else:
+        # Leave the fast lane available while the narrow pool has idle capacity.
+        narrow = [r for r in candidates if r.tp == 1]
+        if any(not r.residents for r in narrow):
+            candidates = narrow
     scored = []
-    for replica in state.candidates:
+    for replica in candidates:
         tp = replica.tp
         prefill = _small_step_ms(tp, request.prompt_tokens, request.prompt_tokens, 1, True)
         pending = [q for q in replica.residents if q.generated_tokens == 0]
@@ -99,13 +109,24 @@ def _medium_build_plan(spec):
 
 
 def _medium_route(request, state):
-    best = state.candidates[0]
+    minimum = min(r.resident_count for r in state.candidates)
+    tied = [r for r in state.candidates if r.resident_count == minimum]
+    if request.prompt_tokens > 8192:
+        return tied[0].id
 
+    def has_long_prefill(replica):
+        return any(q.generated_tokens == 0 and q.prompt_tokens >= 16384 for q in replica.residents)
+
+    for replica in tied:
+        if not has_long_prefill(replica):
+            return replica.id
+    # Even a lone 16K prefill exceeds both Chat and RAG TTFT targets on TP2.
     for replica in state.candidates:
-        if replica.resident_count < best.resident_count:
-            best = replica
-
-    return best.id
+        if replica.resident_count == minimum + 1 and all(
+            q.generated_tokens > 0 for q in replica.residents
+        ):
+            return replica.id
+    return tied[0].id
 
 
 _large_model = None
@@ -121,6 +142,12 @@ def _large_build_plan(spec):
 
 def _large_route(request, state):
     if _large_model == "400b":
+        short_lane, long_lane = state.replicas
+        pending_8k = any(q.prompt_tokens == 8192 and q.generated_tokens == 0
+                         for q in short_lane.residents)
+        if (request.prompt_tokens == 256 and pending_8k and not long_lane.residents
+                and long_lane in state.candidates):
+            return long_lane.id
         preferred = int(request.prompt_tokens >= 16384)
         for replica in state.candidates:
             if replica.id == preferred:
