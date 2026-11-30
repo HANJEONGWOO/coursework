@@ -1,0 +1,177 @@
+{
+  "selected_policy": "experiments/large/isolate.py",
+  "native_only": true,
+  "policy_rule": "TP16 x 2; Chat/RAG prefer replica0, prompt >=16384 prefers replica1; candidate-only fallback.",
+  "evaluations": {
+    "public_s101": {
+      "baseline": {
+        "steady": {
+          "summary": "results/run-20261130-121113-2c663e/large/summary.json",
+          "score": 96.82338770187727,
+          "drain_s": 1.770660628,
+          "classes": {
+            "chat": {
+              "passed": 24,
+              "count": 24
+            },
+            "long": {
+              "passed": 4,
+              "count": 4
+            },
+            "rag": {
+              "passed": 10,
+              "count": 10
+            }
+          }
+        },
+        "shift": {
+          "summary": "results/run-20261130-121113-2c663e/large-shift/summary.json",
+          "score": 44.63303570538616,
+          "drain_s": 183.666817779,
+          "classes": {
+            "chat": {
+              "passed": 12,
+              "count": 22
+            },
+            "long": {
+              "passed": 9,
+              "count": 11
+            },
+            "rag": {
+              "passed": 2,
+              "count": 10
+            }
+          }
+        }
+      },
+      "selected": {
+        "steady": {
+          "summary": "results/run-20261130-122358-5901fc/large/summary.json",
+          "score": 96.09137921211327,
+          "drain_s": 1.770660628,
+          "classes": {
+            "chat": {
+              "passed": 24,
+              "count": 24
+            },
+            "long": {
+              "passed": 4,
+              "count": 4
+            },
+            "rag": {
+              "passed": 10,
+              "count": 10
+            }
+          }
+        },
+        "shift": {
+          "summary": "results/run-20261130-122027-693e65/large-shift/summary.json",
+          "score": 84.62730302765443,
+          "drain_s": 92.858934786,
+          "classes": {
+            "chat": {
+              "passed": 22,
+              "count": 22
+            },
+            "long": {
+              "passed": 10,
+              "count": 11
+            },
+            "rag": {
+              "passed": 10,
+              "count": 10
+            }
+          }
+        }
+      },
+      "baseline_mean": 70.72821170363171,
+      "selected_mean": 90.35934111988385,
+      "mean_improvement": 19.631129416252136
+    },
+    "independent_s202": {
+      "baseline": {
+        "steady": {
+          "summary": "experiments/validation/results/native-20261130-121558-f0fc58/05-large-s202/summary.json",
+          "score": 96.8003184047833,
+          "drain_s": 1.264534881,
+          "classes": {
+            "chat": {
+              "passed": 29,
+              "count": 29
+            },
+            "long": {
+              "passed": 3,
+              "count": 3
+            },
+            "rag": {
+              "passed": 8,
+              "count": 8
+            }
+          }
+        },
+        "shift": {
+          "summary": "experiments/validation/results/native-20261130-121558-f0fc58/06-large-shift-s202/summary.json",
+          "score": 60.64513757261591,
+          "drain_s": 66.727324962,
+          "classes": {
+            "chat": {
+              "passed": 12,
+              "count": 18
+            },
+            "long": {
+              "passed": 11,
+              "count": 14
+            },
+            "rag": {
+              "passed": 7,
+              "count": 11
+            }
+          }
+        }
+      },
+      "selected": {
+        "steady": {
+          "summary": "experiments/large/holdout_results/native-20261130-122457-64e209/02-large-s202/summary.json",
+          "score": 95.2678410836023,
+          "drain_s": 1.52205262,
+          "classes": {
+            "chat": {
+              "passed": 29,
+              "count": 29
+            },
+            "long": {
+              "passed": 3,
+              "count": 3
+            },
+            "rag": {
+              "passed": 8,
+              "count": 8
+            }
+          }
+        },
+        "shift": {
+          "summary": "experiments/large/holdout_results/native-20261130-122457-64e209/01-large-shift-s202/summary.json",
+          "score": 87.54988816198447,
+          "drain_s": 106.891526944,
+          "classes": {
+            "chat": {
+              "passed": 18,
+              "count": 18
+            },
+            "long": {
+              "passed": 14,
+              "count": 14
+            },
+            "rag": {
+              "passed": 11,
+              "count": 11
+            }
+          }
+        }
+      },
+      "baseline_mean": 78.7227279886996,
+      "selected_mean": 91.40886462279339,
+      "mean_improvement": 12.686136634093785
+    }
+  }
+}

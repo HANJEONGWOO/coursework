@@ -1,0 +1,11 @@
+.runtime/
+runtime/
+results/
+setup.log
+__pycache__/
+*.pyc
+experiments/**/runs/
+experiments/**/results/
+experiments/**/*_results/
+experiments/**/cases/
+experiments/**/*.log

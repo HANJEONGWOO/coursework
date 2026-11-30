@@ -1,0 +1,7639 @@
+{
+  "passed": true,
+  "routing_calls": 432,
+  "scope": "Synthetic callback contract probes, not timing or physically simulated schedules.",
+  "checks": [
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        31
+      ],
+      "chosen": 31
+    },
+    {
+      "model": "8b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        15
+      ],
+      "chosen": 15
+    },
+    {
+      "model": "70b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "empty",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "progress",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 256,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 512,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 64,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 1024,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 2048,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 4096,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 128,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 8192,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 16384,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 256,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        0,
+        1
+      ],
+      "chosen": 0
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    },
+    {
+      "model": "400b",
+      "scenario": "crowded",
+      "prompt": 32768,
+      "max_output": 512,
+      "candidates": [
+        1
+      ],
+      "chosen": 1
+    }
+  ]
+}

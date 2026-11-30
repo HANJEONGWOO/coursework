@@ -1,0 +1,981 @@
+{
+  "public": {
+    "baseline": {
+      "run": "results/run-20261130-121113-2c663e",
+      "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24",
+      "overall": {
+        "schema": "pa2-tp-overall-v1",
+        "raw_score": 72.90196385882354,
+        "model_mean": 74.31832580187738,
+        "worst_model_score": 68.65287802966202,
+        "model_scores": {
+          "small": 83.5738876723384,
+          "medium": 68.65287802966202,
+          "large": 70.72821170363171
+        },
+        "details": {
+          "small": {
+            "steady": {
+              "classes": {
+                "chat": {
+                  "count": 48,
+                  "passed": 48,
+                  "score_sum": 4131.506645155716,
+                  "score": 86.07305510741075
+                },
+                "rag": {
+                  "count": 13,
+                  "passed": 13,
+                  "score_sum": 1140.0794551580068,
+                  "score": 87.69841962753898
+                },
+                "long": {
+                  "count": 6,
+                  "passed": 6,
+                  "score_sum": 510.92287551779805,
+                  "score": 85.15381258629968
+                }
+              },
+              "score": 86.30842910708314
+            },
+            "shift": {
+              "classes": {
+                "chat": {
+                  "count": 33,
+                  "passed": 31,
+                  "score_sum": 2685.692415646496,
+                  "score": 81.38461865595443
+                },
+                "rag": {
+                  "count": 24,
+                  "passed": 21,
+                  "score_sum": 1829.056461029346,
+                  "score": 76.21068587622275
+                },
+                "long": {
+                  "count": 18,
+                  "passed": 18,
+                  "score_sum": 1528.6092152508688,
+                  "score": 84.92273418060383
+                }
+              },
+              "score": 80.83934623759366
+            }
+          },
+          "medium": {
+            "steady": {
+              "classes": {
+                "chat": {
+                  "count": 48,
+                  "passed": 46,
+                  "score_sum": 3817.0454804925776,
+                  "score": 79.52178084359537
+                },
+                "rag": {
+                  "count": 13,
+                  "passed": 13,
+                  "score_sum": 1119.413887501525,
+                  "score": 86.10876057704039
+                },
+                "long": {
+                  "count": 6,
+                  "passed": 6,
+                  "score_sum": 493.6371565535244,
+                  "score": 82.2728594255874
+                }
+              },
+              "score": 82.63446694874105
+            },
+            "shift": {
+              "classes": {
+                "chat": {
+                  "count": 33,
+                  "passed": 17,
+                  "score_sum": 1431.5383076445087,
+                  "score": 43.379948716500266
+                },
+                "rag": {
+                  "count": 24,
+                  "passed": 15,
+                  "score_sum": 1273.7528111242727,
+                  "score": 53.0730337968447
+                },
+                "long": {
+                  "count": 18,
+                  "passed": 15,
+                  "score_sum": 1216.0959267312724,
+                  "score": 67.56088481840402
+                }
+              },
+              "score": 54.671289110583
+            }
+          },
+          "large": {
+            "steady": {
+              "classes": {
+                "chat": {
+                  "count": 24,
+                  "passed": 24,
+                  "score_sum": 2322.8519748854706,
+                  "score": 96.78549895356127
+                },
+                "rag": {
+                  "count": 10,
+                  "passed": 10,
+                  "score_sum": 967.4392585403006,
+                  "score": 96.74392585403005
+                },
+                "long": {
+                  "count": 4,
+                  "passed": 4,
+                  "score_sum": 387.7629531921619,
+                  "score": 96.94073829804047
+                }
+              },
+              "score": 96.82338770187727
+            },
+            "shift": {
+              "classes": {
+                "chat": {
+                  "count": 22,
+                  "passed": 12,
+                  "score_sum": 1061.9469876970443,
+                  "score": 48.27031762259292
+                },
+                "rag": {
+                  "count": 10,
+                  "passed": 2,
+                  "score_sum": 171.9158132565967,
+                  "score": 17.19158132565967
+                },
+                "long": {
+                  "count": 11,
+                  "passed": 9,
+                  "score_sum": 752.8092898469649,
+                  "score": 68.43720816790591
+                }
+              },
+              "score": 44.63303570538616
+            }
+          }
+        },
+        "expected_seeds": [
+          "public"
+        ],
+        "formula": "0.75 * mean(model scores) + 0.25 * min(model scores)"
+      },
+      "cases": {
+        "small": {
+          "score": 86.30842910708314,
+          "drain_s": 6.076471308,
+          "passed": {
+            "chat": [
+              48,
+              48
+            ],
+            "long": [
+              6,
+              6
+            ],
+            "rag": [
+              13,
+              13
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "small-shift": {
+          "score": 80.83934623759366,
+          "drain_s": 9.938278036,
+          "passed": {
+            "chat": [
+              31,
+              33
+            ],
+            "long": [
+              18,
+              18
+            ],
+            "rag": [
+              21,
+              24
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "medium": {
+          "score": 82.63446694874105,
+          "drain_s": 15.248172,
+          "passed": {
+            "chat": [
+              46,
+              48
+            ],
+            "long": [
+              6,
+              6
+            ],
+            "rag": [
+              13,
+              13
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "medium-shift": {
+          "score": 54.671289110583,
+          "drain_s": 52.894096975,
+          "passed": {
+            "chat": [
+              17,
+              33
+            ],
+            "long": [
+              15,
+              18
+            ],
+            "rag": [
+              15,
+              24
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "large": {
+          "score": 96.82338770187727,
+          "drain_s": 1.770660628,
+          "passed": {
+            "chat": [
+              24,
+              24
+            ],
+            "long": [
+              4,
+              4
+            ],
+            "rag": [
+              10,
+              10
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "large-shift": {
+          "score": 44.63303570538616,
+          "drain_s": 183.666817779,
+          "passed": {
+            "chat": [
+              12,
+              22
+            ],
+            "long": [
+              9,
+              11
+            ],
+            "rag": [
+              2,
+              10
+            ]
+          },
+          "timing_cache_used": false
+        }
+      }
+    },
+    "final": {
+      "run": "results/run-20261130-123430-38cdf8",
+      "policy_sha256": "463b2d5c34ed5d5e3a74906d0238032ad50cc8a89635b3abd14a5513f56e87ca",
+      "overall": {
+        "schema": "pa2-tp-overall-v1",
+        "raw_score": 78.42475840738747,
+        "model_mean": 81.6820518666293,
+        "worst_model_score": 68.65287802966202,
+        "model_scores": {
+          "small": 86.03393645034203,
+          "medium": 68.65287802966202,
+          "large": 90.35934111988385
+        },
+        "details": {
+          "small": {
+            "steady": {
+              "classes": {
+                "chat": {
+                  "count": 48,
+                  "passed": 48,
+                  "score_sum": 4135.240818675716,
+                  "score": 86.1508503890774
+                },
+                "rag": {
+                  "count": 13,
+                  "passed": 13,
+                  "score_sum": 1140.0794551580068,
+                  "score": 87.69841962753898
+                },
+                "long": {
+                  "count": 6,
+                  "passed": 6,
+                  "score_sum": 510.92287551779805,
+                  "score": 85.15381258629968
+                }
+              },
+              "score": 86.33436086763868
+            },
+            "shift": {
+              "classes": {
+                "chat": {
+                  "count": 33,
+                  "passed": 32,
+                  "score_sum": 2776.5940771457485,
+                  "score": 84.13921445896207
+                },
+                "rag": {
+                  "count": 24,
+                  "passed": 24,
+                  "score_sum": 2098.593239780978,
+                  "score": 87.44138499087408
+                },
+                "long": {
+                  "count": 18,
+                  "passed": 18,
+                  "score_sum": 1541.1588596873999,
+                  "score": 85.61993664929999
+                }
+              },
+              "score": 85.73351203304537
+            }
+          },
+          "medium": {
+            "steady": {
+              "classes": {
+                "chat": {
+                  "count": 48,
+                  "passed": 46,
+                  "score_sum": 3817.0454804925776,
+                  "score": 79.52178084359537
+                },
+                "rag": {
+                  "count": 13,
+                  "passed": 13,
+                  "score_sum": 1119.413887501525,
+                  "score": 86.10876057704039
+                },
+                "long": {
+                  "count": 6,
+                  "passed": 6,
+                  "score_sum": 493.6371565535244,
+                  "score": 82.2728594255874
+                }
+              },
+              "score": 82.63446694874105
+            },
+            "shift": {
+              "classes": {
+                "chat": {
+                  "count": 33,
+                  "passed": 17,
+                  "score_sum": 1431.5383076445087,
+                  "score": 43.379948716500266
+                },
+                "rag": {
+                  "count": 24,
+                  "passed": 15,
+                  "score_sum": 1273.7528111242727,
+                  "score": 53.0730337968447
+                },
+                "long": {
+                  "count": 18,
+                  "passed": 15,
+                  "score_sum": 1216.0959267312724,
+                  "score": 67.56088481840402
+                }
+              },
+              "score": 54.671289110583
+            }
+          },
+          "large": {
+            "steady": {
+              "classes": {
+                "chat": {
+                  "count": 24,
+                  "passed": 24,
+                  "score_sum": 2273.0549811399346,
+                  "score": 94.71062421416394
+                },
+                "rag": {
+                  "count": 10,
+                  "passed": 10,
+                  "score_sum": 965.7219630407291,
+                  "score": 96.5721963040729
+                },
+                "long": {
+                  "count": 4,
+                  "passed": 4,
+                  "score_sum": 387.9652684724119,
+                  "score": 96.99131711810297
+                }
+              },
+              "score": 96.09137921211327
+            },
+            "shift": {
+              "classes": {
+                "chat": {
+                  "count": 22,
+                  "passed": 22,
+                  "score_sum": 1931.5001540147264,
+                  "score": 87.79546154612393
+                },
+                "rag": {
+                  "count": 10,
+                  "passed": 10,
+                  "score_sum": 893.4614554172879,
+                  "score": 89.34614554172879
+                },
+                "long": {
+                  "count": 11,
+                  "passed": 10,
+                  "score_sum": 844.1433219462162,
+                  "score": 76.74030199511057
+                }
+              },
+              "score": 84.62730302765443
+            }
+          }
+        },
+        "expected_seeds": [
+          "public"
+        ],
+        "formula": "0.75 * mean(model scores) + 0.25 * min(model scores)"
+      },
+      "cases": {
+        "small": {
+          "score": 86.33436086763868,
+          "drain_s": 6.076471308,
+          "passed": {
+            "chat": [
+              48,
+              48
+            ],
+            "long": [
+              6,
+              6
+            ],
+            "rag": [
+              13,
+              13
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "small-shift": {
+          "score": 85.73351203304537,
+          "drain_s": 8.194660881,
+          "passed": {
+            "chat": [
+              32,
+              33
+            ],
+            "long": [
+              18,
+              18
+            ],
+            "rag": [
+              24,
+              24
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "medium": {
+          "score": 82.63446694874105,
+          "drain_s": 15.248172,
+          "passed": {
+            "chat": [
+              46,
+              48
+            ],
+            "long": [
+              6,
+              6
+            ],
+            "rag": [
+              13,
+              13
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "medium-shift": {
+          "score": 54.671289110583,
+          "drain_s": 52.894096975,
+          "passed": {
+            "chat": [
+              17,
+              33
+            ],
+            "long": [
+              15,
+              18
+            ],
+            "rag": [
+              15,
+              24
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "large": {
+          "score": 96.09137921211327,
+          "drain_s": 1.770660628,
+          "passed": {
+            "chat": [
+              24,
+              24
+            ],
+            "long": [
+              4,
+              4
+            ],
+            "rag": [
+              10,
+              10
+            ]
+          },
+          "timing_cache_used": false
+        },
+        "large-shift": {
+          "score": 84.62730302765443,
+          "drain_s": 92.858934786,
+          "passed": {
+            "chat": [
+              22,
+              22
+            ],
+            "long": [
+              10,
+              11
+            ],
+            "rag": [
+              10,
+              10
+            ]
+          },
+          "timing_cache_used": false
+        }
+      }
+    },
+    "delta": 5.522794548563937
+  },
+  "independent_seed202": {
+    "baseline": {
+      "schema": "pa2-tp-overall-v1",
+      "raw_score": 75.10214998437505,
+      "model_mean": 76.96814628614298,
+      "worst_model_score": 69.50416107907127,
+      "model_scores": {
+        "8b": 82.67754979065808,
+        "70b": 69.50416107907127,
+        "400b": 78.7227279886996
+      },
+      "details": {
+        "8b": {
+          "sustained": {
+            "classes": {
+              "chat": {
+                "count": 52,
+                "passed": 52,
+                "score_sum": 4503.317835655449,
+                "score": 86.60226607029709
+              },
+              "rag": {
+                "count": 14,
+                "passed": 14,
+                "score_sum": 1225.9527220867237,
+                "score": 87.56805157762312
+              },
+              "long": {
+                "count": 4,
+                "passed": 4,
+                "score_sum": 339.15046238811146,
+                "score": 84.78761559702787
+              }
+            },
+            "score": 86.31931108164936
+          },
+          "shift": {
+            "classes": {
+              "chat": {
+                "count": 26,
+                "passed": 21,
+                "score_sum": 1834.0544709020423,
+                "score": 70.54055657315547
+              },
+              "rag": {
+                "count": 21,
+                "passed": 20,
+                "score_sum": 1715.27043870385,
+                "score": 81.67954470018333
+              },
+              "long": {
+                "count": 27,
+                "passed": 27,
+                "score_sum": 2291.9561340928644,
+                "score": 84.88726422566164
+              }
+            },
+            "score": 79.03578849966681
+          }
+        },
+        "70b": {
+          "sustained": {
+            "classes": {
+              "chat": {
+                "count": 52,
+                "passed": 52,
+                "score_sum": 4354.93412496731,
+                "score": 83.74873317244827
+              },
+              "rag": {
+                "count": 14,
+                "passed": 14,
+                "score_sum": 1202.309529319917,
+                "score": 85.87925209427978
+              },
+              "long": {
+                "count": 4,
+                "passed": 4,
+                "score_sum": 327.10685465902395,
+                "score": 81.77671366475599
+              }
+            },
+            "score": 83.80156631049468
+          },
+          "shift": {
+            "classes": {
+              "chat": {
+                "count": 26,
+                "passed": 18,
+                "score_sum": 1544.410778330255,
+                "score": 59.40041455116365
+              },
+              "rag": {
+                "count": 21,
+                "passed": 12,
+                "score_sum": 1022.6053689201698,
+                "score": 48.695493758103325
+              },
+              "long": {
+                "count": 27,
+                "passed": 19,
+                "score_sum": 1553.1576993092688,
+                "score": 57.52435923367662
+              }
+            },
+            "score": 55.20675584764786
+          }
+        },
+        "400b": {
+          "sustained": {
+            "classes": {
+              "chat": {
+                "count": 29,
+                "passed": 29,
+                "score_sum": 2796.408710065977,
+                "score": 96.42788655399922
+              },
+              "rag": {
+                "count": 8,
+                "passed": 8,
+                "score_sum": 775.1175656992598,
+                "score": 96.88969571240747
+              },
+              "long": {
+                "count": 3,
+                "passed": 3,
+                "score_sum": 291.25011884382957,
+                "score": 97.08337294794319
+              }
+            },
+            "score": 96.8003184047833
+          },
+          "shift": {
+            "classes": {
+              "chat": {
+                "count": 18,
+                "passed": 12,
+                "score_sum": 1086.5345144847915,
+                "score": 60.36302858248842
+              },
+              "rag": {
+                "count": 11,
+                "passed": 7,
+                "score_sum": 572.3796650018246,
+                "score": 52.034515000165875
+              },
+              "long": {
+                "count": 14,
+                "passed": 11,
+                "score_sum": 973.5301678927079,
+                "score": 69.53786913519342
+              }
+            },
+            "score": 60.64513757261591
+          }
+        }
+      },
+      "expected_seeds": [
+        "202"
+      ],
+      "formula": "0.75 * mean(model scores) + 0.25 * min(model scores)"
+    },
+    "selected_components": {
+      "schema": "pa2-tp-overall-v1",
+      "raw_score": 79.0824671302027,
+      "model_mean": 82.27523581391318,
+      "worst_model_score": 69.50416107907127,
+      "model_scores": {
+        "8b": 85.91268173987491,
+        "70b": 69.50416107907127,
+        "400b": 91.40886462279339
+      },
+      "details": {
+        "8b": {
+          "sustained": {
+            "classes": {
+              "chat": {
+                "count": 52,
+                "passed": 52,
+                "score_sum": 4505.0920164154495,
+                "score": 86.63638493106633
+              },
+              "rag": {
+                "count": 14,
+                "passed": 14,
+                "score_sum": 1225.9907508867236,
+                "score": 87.57076792048026
+              },
+              "long": {
+                "count": 4,
+                "passed": 4,
+                "score_sum": 339.15046238811146,
+                "score": 84.78761559702787
+              }
+            },
+            "score": 86.33158948285815
+          },
+          "shift": {
+            "classes": {
+              "chat": {
+                "count": 26,
+                "passed": 24,
+                "score_sum": 2121.4804022960907,
+                "score": 81.59540008831118
+              },
+              "rag": {
+                "count": 21,
+                "passed": 21,
+                "score_sum": 1856.7641470057467,
+                "score": 88.41734033360699
+              },
+              "long": {
+                "count": 27,
+                "passed": 27,
+                "score_sum": 2334.651702356435,
+                "score": 86.46858156875686
+              }
+            },
+            "score": 85.49377399689168
+          }
+        },
+        "70b": {
+          "sustained": {
+            "classes": {
+              "chat": {
+                "count": 52,
+                "passed": 52,
+                "score_sum": 4354.93412496731,
+                "score": 83.74873317244827
+              },
+              "rag": {
+                "count": 14,
+                "passed": 14,
+                "score_sum": 1202.309529319917,
+                "score": 85.87925209427978
+              },
+              "long": {
+                "count": 4,
+                "passed": 4,
+                "score_sum": 327.10685465902395,
+                "score": 81.77671366475599
+              }
+            },
+            "score": 83.80156631049468
+          },
+          "shift": {
+            "classes": {
+              "chat": {
+                "count": 26,
+                "passed": 18,
+                "score_sum": 1544.410778330255,
+                "score": 59.40041455116365
+              },
+              "rag": {
+                "count": 21,
+                "passed": 12,
+                "score_sum": 1022.6053689201698,
+                "score": 48.695493758103325
+              },
+              "long": {
+                "count": 27,
+                "passed": 19,
+                "score_sum": 1553.1576993092688,
+                "score": 57.52435923367662
+              }
+            },
+            "score": 55.20675584764786
+          }
+        },
+        "400b": {
+          "sustained": {
+            "classes": {
+              "chat": {
+                "count": 29,
+                "passed": 29,
+                "score_sum": 2736.6072752844348,
+                "score": 94.36576811325637
+              },
+              "rag": {
+                "count": 8,
+                "passed": 8,
+                "score_sum": 763.322598508726,
+                "score": 95.41532481359074
+              },
+              "long": {
+                "count": 3,
+                "passed": 3,
+                "score_sum": 288.06729097187934,
+                "score": 96.02243032395978
+              }
+            },
+            "score": 95.2678410836023
+          },
+          "shift": {
+            "classes": {
+              "chat": {
+                "count": 18,
+                "passed": 18,
+                "score_sum": 1611.4115087614111,
+                "score": 89.52286159785618
+              },
+              "rag": {
+                "count": 11,
+                "passed": 11,
+                "score_sum": 987.774144542996,
+                "score": 89.79764950390873
+              },
+              "long": {
+                "count": 14,
+                "passed": 14,
+                "score_sum": 1166.6081473786392,
+                "score": 83.32915338418852
+              }
+            },
+            "score": 87.54988816198447
+          }
+        }
+      },
+      "expected_seeds": [
+        "202"
+      ],
+      "formula": "0.75 * mean(model scores) + 0.25 * min(model scores)"
+    },
+    "baseline_evidence": [
+      {
+        "model": "8b",
+        "traffic": "sustained",
+        "score": 86.31931108164936,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/01-small-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      },
+      {
+        "model": "8b",
+        "traffic": "shift",
+        "score": 79.03578849966681,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/02-small-shift-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      },
+      {
+        "model": "70b",
+        "traffic": "sustained",
+        "score": 83.80156631049468,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/03-medium-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      },
+      {
+        "model": "70b",
+        "traffic": "shift",
+        "score": 55.20675584764786,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/04-medium-shift-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      },
+      {
+        "model": "400b",
+        "traffic": "sustained",
+        "score": 96.8003184047833,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/05-large-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      },
+      {
+        "model": "400b",
+        "traffic": "shift",
+        "score": 60.64513757261591,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/06-large-shift-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      }
+    ],
+    "selected_evidence": [
+      {
+        "model": "8b",
+        "traffic": "sustained",
+        "score": 86.33158948285815,
+        "summary": "experiments/small/holdout_results/native-20261130-121900-8236ca/01-small-s202/official_summary.json",
+        "policy_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127"
+      },
+      {
+        "model": "8b",
+        "traffic": "shift",
+        "score": 85.49377399689168,
+        "summary": "experiments/small/holdout_results/native-20261130-121900-8236ca/02-small-shift-s202/official_summary.json",
+        "policy_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127"
+      },
+      {
+        "model": "70b",
+        "traffic": "sustained",
+        "score": 83.80156631049468,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/03-medium-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      },
+      {
+        "model": "70b",
+        "traffic": "shift",
+        "score": 55.20675584764786,
+        "summary": "experiments/validation/results/native-20261130-121558-f0fc58/04-medium-shift-s202/official_summary.json",
+        "policy_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+      },
+      {
+        "model": "400b",
+        "traffic": "shift",
+        "score": 87.54988816198447,
+        "summary": "experiments/large/holdout_results/native-20261130-122457-64e209/01-large-shift-s202/official_summary.json",
+        "policy_sha256": "028b1b587a2442fe3fad0f8f071f4a12c946452ec4b0a0b1324444f0d1e25dce"
+      },
+      {
+        "model": "400b",
+        "traffic": "sustained",
+        "score": 95.2678410836023,
+        "summary": "experiments/large/holdout_results/native-20261130-122457-64e209/02-large-s202/official_summary.json",
+        "policy_sha256": "028b1b587a2442fe3fad0f8f071f4a12c946452ec4b0a0b1324444f0d1e25dce"
+      }
+    ],
+    "scope": "Native measurements of frozen per-model policies, combined with the official aggregator. Integration equivalence is separately replay-checked; this is not a fresh native run of the integrated file."
+  },
+  "submission_sha256": "463b2d5c34ed5d5e3a74906d0238032ad50cc8a89635b3abd14a5513f56e87ca"
+}

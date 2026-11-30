@@ -1,0 +1,68 @@
+{
+  "scope": "70B replica layout and request routing experiments",
+  "decision": "Keep the starter 16 x TP2 layout and least-resident router for 70B.",
+  "reason": "Public-score improvements did not reproduce on independent workloads. The existing starter remains the selected 70B policy; no trace-specific tuning is used.",
+  "experiments_log": "results.jsonl",
+  "baselines": {
+    "public": {
+      "steady": 82.63446694874105,
+      "shift": 54.671289110583,
+      "mean": 68.65287802966202,
+      "run": "../../results/run-20261130-121113-2c663e"
+    },
+    "seed202": {
+      "steady": 83.80156631049468,
+      "shift": 55.20675584764786,
+      "mean": 69.50416107907127,
+      "run": "../validation/results/native-20261130-121558-f0fc58"
+    },
+    "seed303": {
+      "steady": 81.57592813216151,
+      "shift": 62.407407138688676,
+      "mean": 71.99166763542509,
+      "run": "../validation/results/native-20261130-122951-0b3e15"
+    }
+  },
+  "rejected_candidates": [
+    {
+      "file": "candidate.py",
+      "policy": "16 x TP2, conservative padded prefill queues, conditional expected remaining decode work, normalized interference cost.",
+      "public": {
+        "steady": 83.79711305273715,
+        "shift": 65.81704588938192,
+        "mean": 74.80707947105952
+      },
+      "validation": {
+        "seed": 202,
+        "steady": 81.33650466878197,
+        "shift": 53.95993504803042,
+        "mean": 67.6482198584062,
+        "run": "holdout_results/native-20261130-122632-b665fc"
+      },
+      "observation": "On seed 202 steady traffic, one short chat and one 8192-token RAG prompt shared a padded prefill and both missed TTFT. Shift also declined. The candidate was frozen and not tuned on this workload."
+    },
+    {
+      "file": "shared_cost.py",
+      "policy": "Same weights and stateless formula as the 8B candidate, changing only public 70B model constants, latency targets, and TP2 layout.",
+      "public": {
+        "steady": 83.21699586682327,
+        "shift": 57.66089337900024,
+        "mean": 70.43894462291175
+      },
+      "validation": {
+        "seed": 303,
+        "steady": 84.1897337569989,
+        "shift": 57.81473292994077,
+        "mean": 71.00223334346984,
+        "run": "shared_holdout_results/native-20261130-123103-f8c4bd"
+      },
+      "observation": "The new, untuned workload improved steady traffic but worsened shift enough to lower the model mean. Rejected without additional tuning."
+    }
+  ],
+  "integrity": [
+    "Provided engines, scoring and public inputs were not modified.",
+    "Every reported score used native ASTRA through the official scorer with no timing cache.",
+    "Candidate cleanup reproduced all 75 recorded public shift decisions when replayed through the documented API.",
+    "Alternative policies use only current public observations and published constants; no trace or future-output lookup."
+  ]
+}

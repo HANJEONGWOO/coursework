@@ -1,0 +1,15 @@
+{
+  "small": {
+    "source": "experiments/small/tp1_d0.25_i4.py",
+    "sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127"
+  },
+  "medium": {
+    "source": "experiments/baseline/student.py",
+    "sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24"
+  },
+  "large": {
+    "source": "experiments/large/isolate.py",
+    "sha256": "028b1b587a2442fe3fad0f8f071f4a12c946452ec4b0a0b1324444f0d1e25dce"
+  },
+  "submission_sha256": "463b2d5c34ed5d5e3a74906d0238032ad50cc8a89635b3abd14a5513f56e87ca"
+}

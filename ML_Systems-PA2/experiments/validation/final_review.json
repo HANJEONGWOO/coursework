@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "submission_sha256": "463b2d5c34ed5d5e3a74906d0238032ad50cc8a89635b3abd14a5513f56e87ca",
+  "official_source_check": "passed",
+  "provided_tracked_files_unchanged": true,
+  "tracked_file_baseline": "Git index (repository has no HEAD commit).",
+  "combined_worker_reused_across_models": true,
+  "cases": [
+    {
+      "case": "small",
+      "dataset": "public",
+      "decisions": 67,
+      "record": "results/run-20261130-121600-f60e78/small/record.json",
+      "record_sha256": "e1f3fd4b3cb37c728acf89fdc1fba2e46c811fc58653b0d005cf602bb472834d",
+      "component_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127",
+      "matched": true
+    },
+    {
+      "case": "large",
+      "dataset": "public",
+      "decisions": 38,
+      "record": "results/run-20261130-122358-5901fc/large/record.json",
+      "record_sha256": "d472bbb110e9be7f9690aab70cf4751d4e2f8895bfbde6b203085f25ca7fe04d",
+      "component_sha256": "028b1b587a2442fe3fad0f8f071f4a12c946452ec4b0a0b1324444f0d1e25dce",
+      "matched": true
+    },
+    {
+      "case": "medium",
+      "dataset": "public",
+      "decisions": 67,
+      "record": "results/run-20261130-121113-2c663e/medium/record.json",
+      "record_sha256": "b988b2ff6e0b886a52e4f6741de2b0101479f73fc469b78e35f80e48c6b9aaf7",
+      "component_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24",
+      "matched": true
+    },
+    {
+      "case": "small-shift",
+      "dataset": "public",
+      "decisions": 75,
+      "record": "results/run-20261130-121606-91528d/small-shift/record.json",
+      "record_sha256": "8672937c20f5cb4eb5592ca9cc02b70f056cb55e98ad0f649abd3de3211ee071",
+      "component_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127",
+      "matched": true
+    },
+    {
+      "case": "large-shift",
+      "dataset": "public",
+      "decisions": 43,
+      "record": "results/run-20261130-122027-693e65/large-shift/record.json",
+      "record_sha256": "13318c8e9a7dcb10e9ca2088e49b3d65926dab633c8b296d518fb2f2e45ed190",
+      "component_sha256": "028b1b587a2442fe3fad0f8f071f4a12c946452ec4b0a0b1324444f0d1e25dce",
+      "matched": true
+    },
+    {
+      "case": "medium-shift",
+      "dataset": "public",
+      "decisions": 75,
+      "record": "results/run-20261130-121113-2c663e/medium-shift/record.json",
+      "record_sha256": "45908289ad31625146324a1acceae5b51197f754daa017e105a00d76450b2452",
+      "component_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_8b_sustained_s202",
+      "dataset": "independent-holdout",
+      "decisions": 70,
+      "record": "experiments/small/holdout_results/native-20261130-121900-8236ca/01-small-s202/record.json",
+      "record_sha256": "7b5e693e51d09582419eef7078e2a0f74a97b54f08a208222daaa8f578e28f94",
+      "component_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_8b_shift_s202",
+      "dataset": "independent-holdout",
+      "decisions": 74,
+      "record": "experiments/small/holdout_results/native-20261130-121900-8236ca/02-small-shift-s202/record.json",
+      "record_sha256": "4e103e11768667177eba1a5f13f47b5d6ffe21ff45704d1c1de7469c348a8fe0",
+      "component_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_8b_sustained_s303",
+      "dataset": "independent-holdout",
+      "decisions": 70,
+      "record": "experiments/small/holdout_results/native-20261130-121900-8236ca/03-small-s303/record.json",
+      "record_sha256": "069389d89a47fbe40231ff992a1641cc0e6332bbc5844db6cb9f37294da54e5d",
+      "component_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_8b_shift_s303",
+      "dataset": "independent-holdout",
+      "decisions": 71,
+      "record": "experiments/small/holdout_results/native-20261130-121900-8236ca/04-small-shift-s303/record.json",
+      "record_sha256": "38386b431ed5b8c3b610fa5ca7532cc8726249af1fffb7238bd566eccb37e6fb",
+      "component_sha256": "4a0bb6fea9110f6caea6826a4dc4a233212d302ee70402dea3befd3d1b328127",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_70b_sustained_s202",
+      "dataset": "independent-holdout",
+      "decisions": 70,
+      "record": "experiments/validation/results/native-20261130-121558-f0fc58/03-medium-s202/record.json",
+      "record_sha256": "bec612a2fd73f85505646f3b0add8d4621e9417b00b95383ec28082903ce7876",
+      "component_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_70b_shift_s202",
+      "dataset": "independent-holdout",
+      "decisions": 74,
+      "record": "experiments/validation/results/native-20261130-121558-f0fc58/04-medium-shift-s202/record.json",
+      "record_sha256": "db298cf0e942b18320d307f05883b88669847be3f483fbaf96768c9d22c7842c",
+      "component_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_70b_sustained_s303",
+      "dataset": "independent-holdout",
+      "decisions": 70,
+      "record": "experiments/validation/results/native-20261130-122951-0b3e15/01-medium-s303/record.json",
+      "record_sha256": "7f86285ee4d82d7ed8575c42806a2f1e54eb04c3b021338f4dc6269a8ffe9dc5",
+      "component_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_70b_shift_s303",
+      "dataset": "independent-holdout",
+      "decisions": 71,
+      "record": "experiments/validation/results/native-20261130-122951-0b3e15/02-medium-shift-s303/record.json",
+      "record_sha256": "da6dab96e89ded18ad923c6b61b7456aa6348e870ea442214d0b482fa2962368",
+      "component_sha256": "d42d53b40ea4260a9c15fb6de57f20585dbcd182a40fb98c82a56edcb9666b24",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_400b_shift_s202",
+      "dataset": "independent-holdout",
+      "decisions": 43,
+      "record": "experiments/large/holdout_results/native-20261130-122457-64e209/01-large-shift-s202/record.json",
+      "record_sha256": "8b95f206edf0e0ae62e67b66a8edee66d572346f1c6018fc20e4aa43e94ac768",
+      "component_sha256": "028b1b587a2442fe3fad0f8f071f4a12c946452ec4b0a0b1324444f0d1e25dce",
+      "matched": true
+    },
+    {
+      "case": "independent_holdout_400b_sustained_s202",
+      "dataset": "independent-holdout",
+      "decisions": 40,
+      "record": "experiments/large/holdout_results/native-20261130-122457-64e209/02-large-s202/record.json",
+      "record_sha256": "9f94a6ea292e5a815b24d37208793563f1de0b75ef1476954cc74fcdc97af61f",
+      "component_sha256": "028b1b587a2442fe3fad0f8f071f4a12c946452ec4b0a0b1324444f0d1e25dce",
+      "matched": true
+    }
+  ],
+  "routing_decisions": 1018,
+  "scope": "Exact layout and routing replay from selected components' complete native records; no new timing measurement."
+}
