@@ -1,0 +1,9 @@
+PASS: PowerPoint file opens successfully; ZIP integrity checked.
+PASS: 19 slides in original order, with 16:9 aspect ratio.
+PASS: Each slide uses a full-page 2880 x 1620 PNG matching the PDF render.
+PASS: All 19 native speaker-note bodies exactly match the latest English scripts.
+PASS: Original presentation PDF unchanged.
+INFO: Planned talk duration: 600 seconds.
+INFO: Output: Oaken_발표_Jeongwoo_Han.pptx (3.31 MiB).
+INFO: Slide content is image-based; speaker notes are editable text.
+INFO: Verified package structure and embedded images; desktop PowerPoint rendering not available.

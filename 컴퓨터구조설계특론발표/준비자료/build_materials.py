@@ -90,12 +90,8 @@ def build_deck():
     p.draw_line((34, 466), (926, 466), color=(0.80, 0.84, 0.87), width=0.8)
     p.insert_text((34, 493), 'Paper: Minsu Kim et al., ISCA 2025',
                   fontname='PresenterSans', fontsize=13, color=muted)
-    p.insert_text((34, 515), "Based on the authors' original presentation.",
-                  fontname='PresenterSans', fontsize=12, color=muted)
     p.insert_link({'kind': fitz.LINK_URI, 'from': fitz.Rect(32, 477, 440, 499),
                    'uri': DATA['paper_url']})
-    p.insert_link({'kind': fitz.LINK_URI, 'from': fitz.Rect(32, 501, 450, 520),
-                   'uri': DATA['slides_url']})
     doc.set_metadata({
         'title': 'Oaken — Paper Presentation',
         'author': 'Jeongwoo Han (presenter); original slides by Minsu Kim et al.',
