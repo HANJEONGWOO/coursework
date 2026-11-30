@@ -1,0 +1,11 @@
+{
+  "base_commit": "884497a",
+  "comparison": "Start experiments 01 through 16 in rank order. Run the two widths of experiments 05 and 13 independently. Change one model per arm, keeping the original model policies for the other two.",
+  "public_reference": [101],
+  "previously_inspected_diagnostic_seeds": [202, 303],
+  "selection_seeds": [1101, 1102, 1103, 1104, 1105, 1106],
+  "held_out_seeds": [2101, 2102, 2103, 2104],
+  "selection": "For each model, select the greatest official pooled model score on the six selection seeds, including the baseline as a candidate. Resolve exact ties with the baseline first, then earlier proposal and first topology variant. Freeze the three model choices before inspecting held-out candidate results.",
+  "validation": "Compare the frozen file and original on both traffic patterns of all three models using four independently generated held-out seeds, and run the frozen policy on all six public cases. Reaggregate class counts and score sums with score_rubric.aggregate.",
+  "observability": "Policies use the documented request, deployment and current state observations. Native ASTRA through the original bridge and official scorer measures every evaluated policy; no timing cache. Synthetic seeds follow the supplied distribution and are separate from any instructor grading inputs."
+}
