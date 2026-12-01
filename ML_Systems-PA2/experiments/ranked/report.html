@@ -1,0 +1,90 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ML Systems PA2 라우팅 실험 결과</title><style>body{font:16px/1.6 system-ui,sans-serif;color:#192e34;max-width:1160px;margin:3rem auto;padding:0 1rem}h1,h2{line-height:1.25}h2{margin:2.5rem 0 .75rem}h1{font-size:2.25rem}p{max-width:90ch}table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid #cbd6d8;padding:.42rem .55rem;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{background:#eaf1f1}td:nth-child(2){text-align:left}a{color:#11656c}code{font-size:.9em}.scroll{overflow-x:auto}.note{color:#41575c}@media print{body{margin:0}table{font-size:9pt}.scroll{overflow:visible}}</style><main><h1>ML Systems PA2 라우팅 실험 결과</h1>
+<p>선택된 모델별 조합은 <b>8B</b> 13b 28×TP1 + 2×TP2, <b>70B</b> 04 미완료 Long이 막으면 요청 수 +1까지 우회, <b>400B</b> 14 8K RAG가 대기할 때 256토큰 Chat만 대여이다.</p>
+<p>사전 분리 검증 seed 4개에서 공식 합산 종합점수는 <strong>79.003 → 82.144 (+3.141)</strong>였다. 동일 seed 비교는 우세 4회, 동률 0회, 열세 0회였다.</p>
+<div class="scroll"><table><thead><tr><th scope="col">평가 입력</th><th scope="col">기준 종합</th><th scope="col">선택 조합 종합</th><th scope="col">차이</th></tr></thead><tbody>
+<tr><td>공개 101</td><td>78.425</td><td>78.712</td><td>+0.287</td></tr>
+<tr><td>개발 1101~1106</td><td>79.126</td><td>80.651</td><td>+1.525</td></tr>
+<tr><td>분리 검증 2101~2104</td><td>79.003</td><td>82.144</td><td>+3.141</td></tr>
+</tbody></table></div>
+<p>개발 seed에서 효과가 가장 큰 단일 방법은 70B의 4번이었다. 개발 모델 평균을 2.948점 높였고, 분리 검증에서 모델 평균은 69.878점에서 75.838점으로 올랐다. 검증 shift의 첫 토큰 지연 단독 실패는 72건에서 35건으로 감소했고 토큰 간격 단독 실패는 10건에서 18건으로 늘었다. 통과 요청은 합계 29건 증가했다. 공개 입력에서 가장 높았던 단일 후보는 1번으로, 공개 종합점수는 79.193점이었다.</p>
+<h2>모델과 트래픽별 분리 검증</h2>
+<div class="scroll"><table><thead><tr><th scope="col">모델</th><th scope="col">선택</th><th scope="col">steady 기준</th><th scope="col">steady 선택</th><th scope="col">shift 기준</th><th scope="col">shift 선택</th><th scope="col">모델 평균 기준</th><th scope="col">모델 평균 선택</th><th scope="col">평균 차이</th></tr></thead><tbody>
+<tr><td>8B</td><td>13b</td><td>84.549</td><td>85.408</td><td>86.858</td><td>86.458</td><td>85.704</td><td>85.933</td><td>+0.229</td></tr>
+<tr><td>70B</td><td>04</td><td>77.216</td><td>81.354</td><td>62.539</td><td>70.321</td><td>69.878</td><td>75.838</td><td>+5.960</td></tr>
+<tr><td>400B</td><td>14</td><td>94.685</td><td>94.751</td><td>86.422</td><td>87.184</td><td>90.554</td><td>90.967</td><td>+0.414</td></tr>
+</tbody></table></div>
+<h2>16개 실험과 두 가지 추가 구성</h2>
+<p>아래의 steady·shift·모델 평균은 새 개발 seed 6개의 공식 합산값이다. 종합 차이는 해당 모델에만 후보를 적용하고 다른 두 모델에는 기준 정책을 적용했을 때의 변화다. 승·무·패는 이 모델의 단일 seed 평균을 기준 정책과 비교한 횟수다. 05b와 13b는 같은 실험 브랜치의 두 번째 GPU 구성이다.</p>
+<div class="scroll"><table><thead><tr><th scope="col">번호</th><th scope="col">방법</th><th scope="col">모델</th><th scope="col">steady</th><th scope="col">shift</th><th scope="col">모델 평균</th><th scope="col">모델 차이</th><th scope="col">종합 차이</th><th scope="col">공개 종합</th><th scope="col">승/무/패</th></tr></thead><tbody>
+<tr><td>01</td><td>동점에서 미완료 16K 이상 prefill 회피</td><td>70B</td><td>82.560</td><td>61.508</td><td>72.034</td><td>+1.826</td><td>+0.913</td><td>79.194</td><td>5/0/1</td></tr>
+<tr><td>02</td><td>동점에서 4배 이상 긴 prefill을 decode 전용 후보로 우회</td><td>70B</td><td>83.083</td><td>61.717</td><td>72.400</td><td>+2.191</td><td>+1.096</td><td>78.915</td><td>5/0/1</td></tr>
+<tr><td>03</td><td>동시 배정 그룹의 추가 패딩 비용</td><td>70B</td><td>82.326</td><td>59.063</td><td>70.694</td><td>+0.486</td><td>+0.243</td><td>78.851</td><td>3/2/1</td></tr>
+<tr><td>04</td><td>미완료 Long이 막으면 요청 수 +1까지 우회</td><td>70B</td><td>82.275</td><td>64.038</td><td>73.156</td><td>+2.948</td><td>+1.474</td><td>78.604</td><td>5/0/1</td></tr>
+<tr><td>05</td><td>14×TP2 + 1×TP4</td><td>70B</td><td>82.881</td><td>56.204</td><td>69.542</td><td>-0.666</td><td>-0.333</td><td>76.842</td><td>2/0/4</td></tr>
+<tr><td>05b</td><td>12×TP2 + 2×TP4</td><td>70B</td><td>83.543</td><td>54.468</td><td>69.006</td><td>-1.203</td><td>-0.601</td><td>75.815</td><td>1/0/5</td></tr>
+<tr><td>06</td><td>새 요청 TTFT와 기존 decode의 P95 ITL 통과·여유 예측</td><td>70B</td><td>83.514</td><td>55.414</td><td>69.464</td><td>-0.744</td><td>-0.372</td><td>76.938</td><td>2/0/4</td></tr>
+<tr><td>07</td><td>Long 집중 시 TP2 복제본 두 개를 짧은 요청에 우선 배정</td><td>70B</td><td>81.942</td><td>59.422</td><td>70.682</td><td>+0.474</td><td>+0.237</td><td>78.437</td><td>3/1/2</td></tr>
+<tr><td>08</td><td>첫 토큰 직전 Chat 보호</td><td>8B</td><td>85.854</td><td>85.734</td><td>85.794</td><td>-0.045</td><td>-0.011</td><td>78.441</td><td>1/2/3</td></tr>
+<tr><td>09</td><td>동시 배정된 prefill 배치 전체 시간으로 ITL 위험 추정</td><td>8B</td><td>86.181</td><td>85.701</td><td>85.941</td><td>+0.102</td><td>+0.025</td><td>78.401</td><td>3/1/2</td></tr>
+<tr><td>10</td><td>빈 Long 복제본에 256토큰 Chat 한 건 대여</td><td>400B</td><td>95.215</td><td>84.784</td><td>89.999</td><td>-0.249</td><td>-0.062</td><td>78.498</td><td>2/0/4</td></tr>
+<tr><td>11</td><td>가장 먼저 들어간 prefill의 남은 시간 추정</td><td>70B</td><td>83.279</td><td>61.196</td><td>72.237</td><td>+2.029</td><td>+1.014</td><td>78.957</td><td>5/0/1</td></tr>
+<tr><td>12</td><td>요청 유형별 빈도로 보정한 SLO 영향 비교</td><td>70B</td><td>83.621</td><td>58.697</td><td>71.159</td><td>+0.950</td><td>+0.475</td><td>77.532</td><td>4/0/2</td></tr>
+<tr><td>13</td><td>30×TP1 + 1×TP2</td><td>8B</td><td>85.874</td><td>85.869</td><td>85.872</td><td>+0.032</td><td>+0.008</td><td>78.469</td><td>3/0/3</td></tr>
+<tr><td>13b</td><td>28×TP1 + 2×TP2</td><td>8B</td><td>86.271</td><td>85.806</td><td>86.039</td><td>+0.199</td><td>+0.050</td><td>78.504</td><td>5/0/1</td></tr>
+<tr><td>14</td><td>8K RAG가 대기할 때 256토큰 Chat만 대여</td><td>400B</td><td>95.331</td><td>85.173</td><td>90.252</td><td>+0.004</td><td>+0.001</td><td>78.453</td><td>4/1/1</td></tr>
+<tr><td>15</td><td>Long의 decode와 prefill이 겹칠 때 빈 짧은 요청 복제본 사용</td><td>400B</td><td>95.366</td><td>83.974</td><td>89.670</td><td>-0.578</td><td>-0.145</td><td>78.443</td><td>2/2/2</td></tr>
+<tr><td>16</td><td>예측 지연 차이가 작을 때 가장 늦는 복제본의 잔량 최소화</td><td>8B</td><td>85.884</td><td>85.795</td><td>85.839</td><td>+0.000</td><td>+0.000</td><td>78.425</td><td>0/6/0</td></tr>
+</tbody></table></div>
+<h2>검증 seed별 종합점수</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Seed</th><th scope="col">기준</th><th scope="col">선택 조합</th><th scope="col">차이</th></tr></thead><tbody>
+<tr><td>2101</td><td>78.814</td><td>80.758</td><td>+1.945</td></tr>
+<tr><td>2102</td><td>78.903</td><td>81.674</td><td>+2.772</td></tr>
+<tr><td>2103</td><td>80.068</td><td>82.605</td><td>+2.537</td></tr>
+<tr><td>2104</td><td>78.805</td><td>83.631</td><td>+4.826</td></tr>
+</tbody></table></div>
+<h2>검증 요청별 변화</h2>
+<p>회복은 기준 정책에서 실패한 요청이 선택 조합에서 통과한 경우다. 신규 실패는 기준 정책에서는 통과한 요청이 선택 조합에서 실패한 경우다. 요청의 유형별 가중치와 통과한 요청의 지연 여유 및 drain 효율이 점수에 함께 반영된다.</p>
+<div class="scroll"><table><thead><tr><th scope="col">모델</th><th scope="col">트래픽</th><th scope="col">유형</th><th scope="col">기준 통과</th><th scope="col">선택 통과</th><th scope="col">회복</th><th scope="col">신규 실패</th></tr></thead><tbody>
+<tr><td>8B</td><td>steady</td><td>rag</td><td>72</td><td>73</td><td>1</td><td>0</td></tr>
+<tr><td>8B</td><td>steady</td><td>chat</td><td>185</td><td>185</td><td>2</td><td>2</td></tr>
+<tr><td>8B</td><td>steady</td><td>long</td><td>34</td><td>34</td><td>0</td><td>0</td></tr>
+<tr><td>8B</td><td>shift</td><td>chat</td><td>155</td><td>153</td><td>0</td><td>2</td></tr>
+<tr><td>8B</td><td>shift</td><td>rag</td><td>74</td><td>74</td><td>0</td><td>0</td></tr>
+<tr><td>8B</td><td>shift</td><td>long</td><td>68</td><td>68</td><td>0</td><td>0</td></tr>
+<tr><td>70B</td><td>steady</td><td>rag</td><td>65</td><td>73</td><td>8</td><td>0</td></tr>
+<tr><td>70B</td><td>steady</td><td>chat</td><td>178</td><td>181</td><td>5</td><td>2</td></tr>
+<tr><td>70B</td><td>steady</td><td>long</td><td>33</td><td>34</td><td>1</td><td>0</td></tr>
+<tr><td>70B</td><td>shift</td><td>chat</td><td>100</td><td>117</td><td>28</td><td>11</td></tr>
+<tr><td>70B</td><td>shift</td><td>rag</td><td>55</td><td>63</td><td>14</td><td>6</td></tr>
+<tr><td>70B</td><td>shift</td><td>long</td><td>60</td><td>64</td><td>7</td><td>3</td></tr>
+<tr><td>400B</td><td>steady</td><td>rag</td><td>38</td><td>38</td><td>0</td><td>0</td></tr>
+<tr><td>400B</td><td>steady</td><td>chat</td><td>114</td><td>114</td><td>0</td><td>0</td></tr>
+<tr><td>400B</td><td>steady</td><td>long</td><td>18</td><td>18</td><td>0</td><td>0</td></tr>
+<tr><td>400B</td><td>shift</td><td>chat</td><td>92</td><td>92</td><td>0</td><td>0</td></tr>
+<tr><td>400B</td><td>shift</td><td>rag</td><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+<tr><td>400B</td><td>shift</td><td>long</td><td>39</td><td>39</td><td>0</td><td>0</td></tr>
+</tbody></table></div>
+<h2>재현 정보</h2>
+<p><a href="../../results/run-20261130-143624-129669/index.html">공식 공개 6개 케이스 리포트</a>와 <a href="runs.csv">전체 케이스별 실행 목록</a>에서 개별 측정값을 확인할 수 있다.</p>
+<p>기준 커밋은 <code>884497a</code>이다. 각 실험 브랜치에서 동일 입력의 steady와 shift를 native ASTRA로 실행했다. 공개 seed 101과 기존 진단 seed 202·303은 모델별 우승 후보 선정에서 제외했다. 1101~1106을 합산해 각 모델의 우승 후보를 고정하고, 공개 여섯 케이스와 분리 검증 seed 2101~2104에서 통합 파일을 실행했다. 검증 입력은 공개된 분포를 독립적으로 샘플링했다. 과제 성적은 강의 채점 입력과 다른 제출물의 순위에 따라 달라진다.</p>
+<p>케이스별 요청 점수는 먼저 모델·트래픽·요청 유형별로 seed를 합쳐 평균냈다. 그런 뒤 유형과 트래픽에 같은 비중을 적용했다. 종합은 모델 평균의 75%와 최저 모델 점수의 25%를 더한 값이다.</p>
+<p>사용한 <a href="protocol.json">비교 기준</a>, <a href="development.json">전체 개발 결과</a>, <a href="selection.json">후보 선택 기록</a>, <a href="final.json">최종 검증값</a>, <a href="paired.json">요청별 진단</a>, <a href="../../student.py">통합 정책</a>을 확인할 수 있다.</p>
+<div class="scroll"><table><thead><tr><th scope="col">번호</th><th scope="col">실험 브랜치</th><th scope="col">커밋</th></tr></thead><tbody>
+<tr><td>01</td><td>pa2/experiment-01-long-tie</td><td>596c2f1</td></tr>
+<tr><td>02</td><td>pa2/experiment-02-ratio-tie</td><td>f913ce9</td></tr>
+<tr><td>03</td><td>pa2/experiment-03-batch-padding</td><td>d413031</td></tr>
+<tr><td>04</td><td>pa2/experiment-04-plus-one</td><td>10306bf</td></tr>
+<tr><td>05</td><td>pa2/experiment-05-mixed-tp</td><td>de2a7b0</td></tr>
+<tr><td>06</td><td>pa2/experiment-06-slo-impact</td><td>4205bad</td></tr>
+<tr><td>07</td><td>pa2/experiment-07-reserve</td><td>8a4937b</td></tr>
+<tr><td>08</td><td>pa2/experiment-08-near-decode</td><td>d204840</td></tr>
+<tr><td>09</td><td>pa2/experiment-09-batch-itl</td><td>824b928</td></tr>
+<tr><td>10</td><td>pa2/experiment-10-chat-loan</td><td>ac7bc58</td></tr>
+<tr><td>11</td><td>pa2/experiment-11-prefill-age</td><td>043b47e</td></tr>
+<tr><td>12</td><td>pa2/experiment-12-class-impact</td><td>752ae03</td></tr>
+<tr><td>13</td><td>pa2/experiment-13-small-mixed</td><td>f416d09</td></tr>
+<tr><td>14</td><td>pa2/experiment-14-padded-loan</td><td>2d1f7ea</td></tr>
+<tr><td>15</td><td>pa2/experiment-15-long-overflow</td><td>f7d2c58</td></tr>
+<tr><td>16</td><td>pa2/experiment-16-drain-tie</td><td>8169fa7</td></tr>
+</tbody></table></div>
+</main></html>

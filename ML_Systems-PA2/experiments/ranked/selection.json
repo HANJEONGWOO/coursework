@@ -1,0 +1,29 @@
+{
+  "selection_seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106
+  ],
+  "choices": {
+    "small": {
+      "arm": "13b",
+      "model": 86.03851207529448,
+      "policy_sha256": "a9b766ed663c584ab3d727542d4b15e5fbaad7c8d1ff7f211f45b4b8b5f6f0f5"
+    },
+    "medium": {
+      "arm": "04",
+      "model": 73.15630414645827,
+      "policy_sha256": "fe6a75c9c0f69dd89e1d4ee6717d6d05ab1d1962e8bd803728eb5029828f6dbf"
+    },
+    "large": {
+      "arm": "14",
+      "model": 90.25220193488977,
+      "policy_sha256": "181037afbd2ad28ac4bb049564ed8c48b4fa4f37bacbe0cae9927945f165a0b4"
+    }
+  },
+  "protocol_sha256": "2f0a00c6925428aa3d4ce5913e2b6d1d120de41114fb00d0be7dd56f61149149",
+  "native_binary_sha256": "229d6eb7abebd2e404fb078c47393726dbc8ae0fbfe731d0142a8d741999cba4"
+}
